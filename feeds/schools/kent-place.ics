@@ -309,20 +309,20 @@ SUMMARY:Linden at Kent Place (Varsity Girls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2581:7671440@union-county-interscholastic-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261010T133000
-DTEND;TZID=America/New_York:20261010T153000
-SUMMARY:Cranford vs Kent Place (Varsity Girls Girls Soccer)
-DESCRIPTION:Varsity Girls Girls Soccer - Home - 1:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2581:7671446@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261010T133000
 DTEND;TZID=America/New_York:20261010T153000
 SUMMARY:Cranford vs Kent Place (Junior Varsity Girls Girls Soccer)
 DESCRIPTION:Junior Varsity Girls Girls Soccer - Home - 1:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2581:7671440@union-county-interscholastic-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261010T133000
+DTEND;TZID=America/New_York:20261010T153000
+SUMMARY:Cranford vs Kent Place (Varsity Girls Girls Soccer)
+DESCRIPTION:Varsity Girls Girls Soccer - Home - 1:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2581:7569178@union-county-interscholastic-athletic-conference
@@ -626,6 +626,24 @@ DTSTART;TZID=America/New_York:20261209T160000
 DTEND;TZID=America/New_York:20261209T180000
 SUMMARY:Elizabeth at Kent Place (Varsity Girls Girls Swimming)
 DESCRIPTION:Varsity Girls Girls Swimming - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics:KentPlace:11795476www.kentplace.org@union-county-interscholastic-
+ athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261210T093000
+DTEND;TZID=America/New_York:20261210T113000
+SUMMARY:Kent Place vs TBD (Swimming)
+DESCRIPTION:Swimming - Home - 9:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics:KentPlace:11795477www.kentplace.org@union-county-interscholastic-
+ athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261210T093000
+DTEND;TZID=America/New_York:20261210T113000
+SUMMARY:Kent Place vs TBD (Squash)
+DESCRIPTION:Squash - Home - 9:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ics:KentPlace:11690899www.kentplace.org@union-county-interscholastic-
