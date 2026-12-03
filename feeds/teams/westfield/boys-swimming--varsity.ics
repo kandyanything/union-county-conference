@@ -24,7 +24,7 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ds:2607:7819758@union-county-interscholastic-athletic-conference
+UID:ds:2607:7765725@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261203T163000
 DTEND;TZID=America/New_York:20261203T183000
@@ -79,5 +79,13 @@ DTSTART;TZID=America/New_York:20270121T153000
 DTEND;TZID=America/New_York:20270121T173000
 SUMMARY:Summit vs Westfield (Varsity Boys Boys Swimming)
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105970263@union-county-interscholastic-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Oratory Prep at Westfield (Varsity Boys Boys Swimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Away
 END:VEVENT
 END:VCALENDAR

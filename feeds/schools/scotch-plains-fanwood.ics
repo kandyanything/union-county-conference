@@ -1251,15 +1251,6 @@ SUMMARY:Cranford at Scotch Plains-Fanwood (Junior Varsity Girls Field Hoc
 DESCRIPTION:Junior Varsity Girls Field Hockey - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:39378:7703314@union-county-interscholastic-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261029T180000
-DTEND;TZID=America/New_York:20261029T200000
-SUMMARY:Scotch Plains-Fanwood vs North Plainfield Public Schools (Varsity
-  Girls Girls Cheerleading)
-DESCRIPTION:Varsity Girls Girls Cheerleading - Home - 6:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:39378:7700451@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261029T180000
@@ -1267,6 +1258,15 @@ DTEND;TZID=America/New_York:20261029T200000
 SUMMARY:Scotch Plains-Fanwood vs North Plainfield Public Schools (Varsity
   Boys Football)
 DESCRIPTION:Varsity Boys Football - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39378:7703314@union-county-interscholastic-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261029T180000
+DTEND;TZID=America/New_York:20261029T200000
+SUMMARY:Scotch Plains-Fanwood vs North Plainfield Public Schools (Varsity
+  Girls Girls Cheerleading)
+DESCRIPTION:Varsity Girls Girls Cheerleading - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:39378:7728683@union-county-interscholastic-athletic-conference
@@ -1516,7 +1516,7 @@ SUMMARY:Scotch Plains-Fanwood at Governor Livingston (Varsity Boys Boys I
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 4:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2607:7765980@union-county-interscholastic-athletic-conference
+UID:ds:2607:7819837@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T160000
 DTEND;TZID=America/New_York:20261215T180000
@@ -1533,7 +1533,7 @@ SUMMARY:Scotch Plains-Fanwood vs Livingston High School (Varsity Boys Boy
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 8:35 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2821:7769385@union-county-interscholastic-athletic-conference
+UID:ds:2821:7819855@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261216T160000
 DTEND;TZID=America/New_York:20261216T180000
@@ -1550,7 +1550,7 @@ SUMMARY:Rahway at Scotch Plains-Fanwood (Junior Varsity Boys Boys Wrestli
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2821:7819864@union-county-interscholastic-athletic-conference
+UID:ds:2821:7768804@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261216T180000
 DTEND;TZID=America/New_York:20261216T200000
@@ -1654,7 +1654,7 @@ SUMMARY:Scotch Plains-Fanwood vs Summit (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2821:7719541@union-county-interscholastic-athletic-conference
+UID:ds:2821:7819952@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T160000
 DTEND;TZID=America/New_York:20261222T180000
@@ -1748,7 +1748,7 @@ SUMMARY:Scotch Plains-Fanwood at Summit (Varsity Coed Coed Swimming)
 DESCRIPTION:Varsity Coed Coed Swimming - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2886:7713947@union-county-interscholastic-athletic-conference
+UID:ds:2886:7820029@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T153000
 DTEND;TZID=America/New_York:20270105T173000
@@ -1813,7 +1813,7 @@ SUMMARY:Scotch Plains-Fanwood vs Elizabeth (Varsity Coed Coed Swimming)
 DESCRIPTION:Varsity Coed Coed Swimming - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2630:7569943@union-county-interscholastic-athletic-conference
+UID:ds:2630:7820102@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T203500
 DTEND;TZID=America/New_York:20270106T223500
@@ -1822,7 +1822,7 @@ SUMMARY:Governor Livingston at Scotch Plains-Fanwood (Varsity Coed Coed I
 DESCRIPTION:Varsity Coed Coed Ice Hockey - Away - 8:35 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:39378:7569943@union-county-interscholastic-athletic-conference
+UID:ds:39378:7820102@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T203500
 DTEND;TZID=America/New_York:20270106T223500
@@ -1831,12 +1831,21 @@ SUMMARY:Scotch Plains-Fanwood vs Governor Livingston (Varsity Boys Boys I
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 8:35 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:39378:7820139@union-county-interscholastic-athletic-conference
+UID:ds:39378:7692894@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T154500
 DTEND;TZID=America/New_York:20270108T174500
 SUMMARY:Scotch Plains-Fanwood at Summit (Varsity Boys Boys Ice Hockey)
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39378:7820145@union-county-interscholastic-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270108T160000
+DTEND;TZID=America/New_York:20270108T180000
+SUMMARY:Scotch Plains-Fanwood at Columbia Middle School (Middle School Gi
+ rls Girls Basketball)
+DESCRIPTION:Middle School Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:39378:7629602@union-county-interscholastic-athletic-conference
@@ -1848,16 +1857,7 @@ SUMMARY:Scotch Plains-Fanwood vs Columbia Middle School (Middle School Bo
 DESCRIPTION:Middle School Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:39378:7629965@union-county-interscholastic-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270108T160000
-DTEND;TZID=America/New_York:20270108T180000
-SUMMARY:Scotch Plains-Fanwood at Columbia Middle School (Middle School Gi
- rls Girls Basketball)
-DESCRIPTION:Middle School Girls Girls Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2584:7818522@union-county-interscholastic-athletic-conference
+UID:ds:2584:7818523@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T083000
 DTEND;TZID=America/New_York:20270109T103000
@@ -1866,7 +1866,7 @@ SUMMARY:David Brearley at Scotch Plains-Fanwood (Varsity Boys Boys Wrestl
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 8:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2812:7818522@union-county-interscholastic-athletic-conference
+UID:ds:2812:7818523@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T083000
 DTEND;TZID=America/New_York:20270109T103000
@@ -1874,22 +1874,22 @@ SUMMARY:Plainfield at Scotch Plains-Fanwood (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 8:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:39378:7591890@union-county-interscholastic-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270109T083000
-DTEND;TZID=America/New_York:20270109T103000
-SUMMARY:Scotch Plains-Fanwood vs East Side High School (Junior Varsity Bo
- ys Boys Wrestling)
-DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 8:30 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:39378:7818522@union-county-interscholastic-athletic-conference
+UID:ds:39378:7818523@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T083000
 DTEND;TZID=America/New_York:20270109T103000
 SUMMARY:Scotch Plains-Fanwood vs East Side High School (Varsity Boys Boys
   Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 8:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:39378:7818520@union-county-interscholastic-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270109T083000
+DTEND;TZID=America/New_York:20270109T103000
+SUMMARY:Scotch Plains-Fanwood vs East Side High School (Junior Varsity Bo
+ ys Boys Wrestling)
+DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 8:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2581:7585502@union-county-interscholastic-athletic-conference
@@ -2024,7 +2024,7 @@ SUMMARY:Arthur L. Johnson vs Scotch Plains-Fanwood (Junior Varsity Boys B
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2509:7663510@union-county-interscholastic-athletic-conference
+UID:ds:2509:7820282@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270113T173000
 DTEND;TZID=America/New_York:20270113T193000
@@ -2094,7 +2094,7 @@ SUMMARY:Scotch Plains-Fanwood vs Bound Brook High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:39378:7820361@union-county-interscholastic-athletic-conference
+UID:ds:39378:7713559@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T153000
 DTEND;TZID=America/New_York:20270119T173000
@@ -2327,7 +2327,7 @@ SUMMARY:Elizabeth at Scotch Plains-Fanwood (Varsity Girls Girls Wrestling)
 DESCRIPTION:Varsity Girls Girls Wrestling - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2698:7820589@union-county-interscholastic-athletic-conference
+UID:ds:2698:7515247@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T170000
 DTEND;TZID=America/New_York:20270127T190000
