@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AthlitIQ//Union County Interscholastic Athletic Conference//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Union County Interscholastic Athletic Conference — Kent Plac
+ e Middle School Swimming
+X-WR-TIMEZONE:America/New_York
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ics:KentPlace:11821436www.kentplace.org@union-county-interscholastic-
+ athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270106T101500
+DTEND;TZID=America/New_York:20270106T121500
+SUMMARY:Kent Place at Morristown Beard School (Middle School Swimming)
+DESCRIPTION:Middle School Swimming - Away - 10:15 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics:KentPlace:11821472www.kentplace.org@union-county-interscholastic-
+ athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270120T110000
+DTEND;TZID=America/New_York:20270120T130000
+SUMMARY:Kent Place vs Pope John Middle School (Middle School Swimming)
+DESCRIPTION:Middle School Swimming - Home - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics:KentPlace:11821492www.kentplace.org@union-county-interscholastic-
+ athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270127T104500
+DTEND;TZID=America/New_York:20270127T124500
+SUMMARY:Kent Place at Newark Academy (Middle School Swimming)
+DESCRIPTION:Middle School Swimming - Away - 10:45 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics:KentPlace:11821517www.kentplace.org@union-county-interscholastic-
+ athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270205T110000
+DTEND;TZID=America/New_York:20270205T130000
+SUMMARY:Kent Place at Elizabeth (Middle School Swimming)
+DESCRIPTION:Middle School Swimming - Away - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics:KentPlace:11821524www.kentplace.org@union-county-interscholastic-
+ athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270209T104500
+DTEND;TZID=America/New_York:20270209T124500
+SUMMARY:Kent Place at Montclair Kimberley Academy (Middle School Swimming)
+DESCRIPTION:Middle School Swimming - Away - 10:45 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics:KentPlace:11821558www.kentplace.org@union-county-interscholastic-
+ athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270224T110000
+DTEND;TZID=America/New_York:20270224T130000
+SUMMARY:Kent Place at TBA (Middle School Swimming)
+DESCRIPTION:Middle School Swimming - Away - 11:00 AM
+END:VEVENT
+END:VCALENDAR
