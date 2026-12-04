@@ -83,9 +83,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:105970263@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
+DTSTART;TZID=America/New_York:20270124T100000
+DTEND;TZID=America/New_York:20270124T120000
 SUMMARY:Oratory Prep at Westfield (Varsity Boys Boys Swimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Away
+DESCRIPTION:Varsity Boys Boys Swimming - Away - 10:00 AM
 END:VEVENT
 END:VCALENDAR
