@@ -734,20 +734,20 @@ SUMMARY:Summit vs Barringer High School (Junior Varsity Boys Boys Soccer)
 DESCRIPTION:Junior Varsity Boys Boys Soccer - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2886:7549063@union-county-interscholastic-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260911T160000
-DTEND;TZID=America/New_York:20260911T180000
-SUMMARY:Summit vs Carteret High School (Varsity Boys Football)
-DESCRIPTION:Varsity Boys Football - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2886:7531236@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260911T160000
 DTEND;TZID=America/New_York:20260911T180000
 SUMMARY:Summit vs Madison High School (Freshman Girls Girls Soccer)
 DESCRIPTION:Freshman Girls Girls Soccer - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2886:7549063@union-county-interscholastic-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260911T160000
+DTEND;TZID=America/New_York:20260911T180000
+SUMMARY:Summit vs Carteret High School (Varsity Boys Football)
+DESCRIPTION:Varsity Boys Football - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2886:7534494@union-county-interscholastic-athletic-conference
@@ -2677,20 +2677,20 @@ SUMMARY:Summit vs Oak Knoll (Varsity Girls Girls Volleyball)
 DESCRIPTION:Varsity Girls Girls Volleyball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2607:7532101@union-county-interscholastic-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261027T161500
-DTEND;TZID=America/New_York:20261027T181500
-SUMMARY:Elizabeth vs Summit (Junior Varsity Girls Girls Soccer)
-DESCRIPTION:Junior Varsity Girls Girls Soccer - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2607:7532094@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261027T161500
 DTEND;TZID=America/New_York:20261027T181500
 SUMMARY:Elizabeth vs Summit (Varsity Girls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2607:7532101@union-county-interscholastic-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261027T161500
+DTEND;TZID=America/New_York:20261027T181500
+SUMMARY:Elizabeth vs Summit (Junior Varsity Girls Girls Soccer)
+DESCRIPTION:Junior Varsity Girls Girls Soccer - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2886:7552779@union-county-interscholastic-athletic-conference
@@ -3526,6 +3526,14 @@ SUMMARY:Summit vs Millburn High School (Unified Coed Coed Basketball)
 DESCRIPTION:Unified Coed Coed Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2886:7845348@union-county-interscholastic-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261222T160000
+DTEND;TZID=America/New_York:20261222T180000
+SUMMARY:Summit at Nutley High School (Varsity Boys Boys Ice Hockey)
+DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2886:7707763@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T164500
@@ -3574,12 +3582,28 @@ SUMMARY:Governor Livingston at Summit (Varsity Coed Coed Ice Hockey)
 DESCRIPTION:Varsity Coed Coed Ice Hockey - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2886:7818364@union-county-interscholastic-athletic-conference
+UID:ds:2886:7569917@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261227T090000
 DTEND;TZID=America/New_York:20261227T110000
 SUMMARY:Summit vs Governor Livingston (Varsity Boys Boys Ice Hockey)
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2630:7819979@union-county-interscholastic-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261227T093000
+DTEND;TZID=America/New_York:20261227T113000
+SUMMARY:Governor Livingston at Summit (Varsity Coed Coed Ice Hockey)
+DESCRIPTION:Varsity Coed Coed Ice Hockey - Away - 9:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2886:7819979@union-county-interscholastic-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261227T093000
+DTEND;TZID=America/New_York:20261227T113000
+SUMMARY:Summit vs Governor Livingston (Varsity Boys Boys Ice Hockey)
+DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 9:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2509:7819982@union-county-interscholastic-athletic-conference
@@ -3648,7 +3672,7 @@ SUMMARY:Scotch Plains-Fanwood at Summit (Varsity Coed Coed Swimming)
 DESCRIPTION:Varsity Coed Coed Swimming - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2886:7713947@union-county-interscholastic-athletic-conference
+UID:ds:2886:7820029@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T153000
 DTEND;TZID=America/New_York:20270105T173000
@@ -3673,15 +3697,6 @@ SUMMARY:New Providence at Summit (Freshman Boys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2886:7840568@union-county-interscholastic-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270105T160000
-DTEND;TZID=America/New_York:20270105T180000
-SUMMARY:Summit vs Hillsborough Athletics (Middle School Girls Girls Baske
- tball)
-DESCRIPTION:Middle School Girls Girls Basketball - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2886:7840563@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T160000
@@ -3689,6 +3704,15 @@ DTEND;TZID=America/New_York:20270105T180000
 SUMMARY:Summit at Hillsborough Athletics (Middle School Boys Boys Basketb
  all)
 DESCRIPTION:Middle School Boys Boys Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2886:7840568@union-county-interscholastic-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270105T160000
+DTEND;TZID=America/New_York:20270105T180000
+SUMMARY:Summit vs Hillsborough Athletics (Middle School Girls Girls Baske
+ tball)
+DESCRIPTION:Middle School Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2509:7445066@union-county-interscholastic-athletic-conference
@@ -3723,7 +3747,7 @@ SUMMARY:Summit vs TBD (Varsity Coed Coed Indoor Track)
 DESCRIPTION:Varsity Coed Coed Indoor Track - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2886:7808706@union-county-interscholastic-athletic-conference
+UID:ds:2886:7707740@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T164500
 DTEND;TZID=America/New_York:20270106T184500
@@ -3731,7 +3755,7 @@ SUMMARY:Summit vs Chatham High School (Varsity Girls Girls Ice Hockey)
 DESCRIPTION:Varsity Girls Girls Ice Hockey - Home - 4:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2886:7690572@union-county-interscholastic-athletic-conference
+UID:ds:2886:7814082@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T173000
 DTEND;TZID=America/New_York:20270106T193000
@@ -3740,7 +3764,7 @@ SUMMARY:Summit at North Plainfield Public Schools (Junior Varsity Boys Bo
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2886:7690573@union-county-interscholastic-athletic-conference
+UID:ds:2886:7814095@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T203000
@@ -3864,20 +3888,12 @@ SUMMARY:Cranford at Summit (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2698:7820219@union-county-interscholastic-athletic-conference
+UID:ds:2698:7585825@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T160000
 DTEND;TZID=America/New_York:20270112T180000
 SUMMARY:Linden at Summit (Junior Varsity Girls Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2607:7713925@union-county-interscholastic-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270112T163000
-DTEND;TZID=America/New_York:20270112T183000
-SUMMARY:Elizabeth vs Summit (Varsity Boys Boys Swimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2607:7820232@union-county-interscholastic-athletic-conference
@@ -3886,6 +3902,14 @@ DTSTART;TZID=America/New_York:20270112T163000
 DTEND;TZID=America/New_York:20270112T183000
 SUMMARY:Elizabeth vs Summit (Varsity Girls Girls Swimming)
 DESCRIPTION:Varsity Girls Girls Swimming - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2607:7713925@union-county-interscholastic-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270112T163000
+DTEND;TZID=America/New_York:20270112T183000
+SUMMARY:Elizabeth vs Summit (Varsity Boys Boys Swimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2698:7820236@union-county-interscholastic-athletic-conference
@@ -3979,7 +4003,7 @@ SUMMARY:Roselle Park at Summit (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2886:7692899@union-county-interscholastic-athletic-conference
+UID:ds:2886:7818644@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270113T180000
 DTEND;TZID=America/New_York:20270113T200000
@@ -4004,7 +4028,7 @@ SUMMARY:Summit vs TBD (Varsity Coed Coed Indoor Track)
 DESCRIPTION:Varsity Coed Coed Indoor Track - Home - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2654:7692865@union-county-interscholastic-athletic-conference
+UID:ds:2654:7820295@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T160000
 DTEND;TZID=America/New_York:20270114T180000
@@ -4054,7 +4078,7 @@ SUMMARY:Elizabeth vs Summit (Junior Varsity Girls Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2654:7692864@union-county-interscholastic-athletic-conference
+UID:ds:2654:7820314@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T173000
 DTEND;TZID=America/New_York:20270114T193000
@@ -4422,7 +4446,7 @@ SUMMARY:Arthur L. Johnson at Summit (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:39378:7820569@union-county-interscholastic-athletic-conference
+UID:ds:39378:7692903@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T183000
 DTEND;TZID=America/New_York:20270126T203000
@@ -4438,7 +4462,7 @@ SUMMARY:Cranford at Summit (Junior Varsity Girls Girls Ice Hockey)
 DESCRIPTION:Junior Varsity Girls Girls Ice Hockey - Away - 8:35 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2886:7810067@union-county-interscholastic-athletic-conference
+UID:ds:2886:7707779@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T164500
 DTEND;TZID=America/New_York:20270127T184500
@@ -4446,7 +4470,7 @@ SUMMARY:Summit vs Madison High School (Varsity Girls Girls Ice Hockey)
 DESCRIPTION:Varsity Girls Girls Ice Hockey - Home - 4:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2886:7815155@union-county-interscholastic-athletic-conference
+UID:ds:2886:7690416@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T180000
 DTEND;TZID=America/New_York:20270127T200000
@@ -4463,7 +4487,7 @@ SUMMARY:Governor Livingston at Summit (Junior Varsity Girls Girls Basketb
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2509:7445107@union-county-interscholastic-athletic-conference
+UID:ds:2509:7820600@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T160000
 DTEND;TZID=America/New_York:20270128T180000
@@ -4471,7 +4495,7 @@ SUMMARY:Arthur L. Johnson at Summit (Freshman Boys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2630:7605586@union-county-interscholastic-athletic-conference
+UID:ds:2630:7820626@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T173000
 DTEND;TZID=America/New_York:20270128T193000
