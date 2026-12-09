@@ -185,20 +185,20 @@ SUMMARY:Summit at Oak Knoll (Junior Varsity Girls Field Hockey)
 DESCRIPTION:Junior Varsity Girls Field Hockey - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2886:7549245@union-county-interscholastic-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260923T160000
-DTEND;TZID=America/New_York:20260923T180000
-SUMMARY:Summit vs Oak Knoll (Middle School Girls Field Hockey)
-DESCRIPTION:Middle School Girls Field Hockey - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2886:7647073@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260923T160000
 DTEND;TZID=America/New_York:20260923T180000
 SUMMARY:Summit vs Oak Knoll (Middle School Coed Coed Cross Country)
 DESCRIPTION:Middle School Coed Coed Cross Country - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2886:7549245@union-county-interscholastic-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260923T160000
+DTEND;TZID=America/New_York:20260923T180000
+SUMMARY:Summit vs Oak Knoll (Middle School Girls Field Hockey)
+DESCRIPTION:Middle School Girls Field Hockey - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2630:7636312@union-county-interscholastic-athletic-conference
@@ -543,15 +543,6 @@ SUMMARY:Oak Knoll at Westfield (Varsity Ice Hockey)
 DESCRIPTION:Varsity Ice Hockey - Away - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ics:KentPlace:11928491www.kentplace.org@union-county-interscholastic-
- athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261215T110000
-DTEND;TZID=America/New_York:20261215T130000
-SUMMARY:Kent Place at Oak Knoll (Varsity Fencing)
-DESCRIPTION:Varsity Fencing - Away - 11:00 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:ics:OakKnoll:16671070www.oakknoll.org@union-county-interscholastic-at
  hletic-conference
 DTSTAMP:20250801T000000Z
@@ -562,15 +553,6 @@ SUMMARY:Oak Knoll at Montclair Kimberley Academy (Middle School Basketbal
 DESCRIPTION:Middle School Basketball - Away - 10:45 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ics:OakKnoll:16757570www.oakknoll.org@union-county-interscholastic-at
- hletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261216T110000
-DTEND;TZID=America/New_York:20261216T130000
-SUMMARY:Oak Knoll vs Kent Place (Varsity Fencing)
-DESCRIPTION:Varsity Fencing - Home - 11:00 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:ics:OakKnoll:16757212www.oakknoll.org@union-county-interscholastic-at
  hletic-conference
 DTSTAMP:20250801T000000Z
@@ -578,6 +560,15 @@ DTSTART;TZID=America/New_York:20261216T110000
 DTEND;TZID=America/New_York:20261216T130000
 SUMMARY:Oak Knoll vs David Brearley (Varsity Basketball)
 DESCRIPTION:Varsity Basketball - Home - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics:KentPlace:11931025www.kentplace.org@union-county-interscholastic-
+ athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261216T113000
+DTEND;TZID=America/New_York:20261216T133000
+SUMMARY:Kent Place at Oak Knoll (Varsity Fencing)
+DESCRIPTION:Varsity Fencing - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ics:OakKnoll:16671071www.oakknoll.org@union-county-interscholastic-at
@@ -1397,7 +1388,7 @@ SUMMARY:Oak Knoll at Elizabeth (Varsity Basketball)
 DESCRIPTION:Varsity Basketball - Away - 6:45 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2607:7820655@union-county-interscholastic-athletic-conference
+UID:ds:2607:7767587@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270130T100000
 DTEND;TZID=America/New_York:20270130T120000
