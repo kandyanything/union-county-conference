@@ -24,11 +24,27 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:ds:2607:7857841@union-county-interscholastic-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270416T161500
+DTEND;TZID=America/New_York:20270416T181500
+SUMMARY:Elizabeth at Oak Knoll (Varsity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2630:7708551@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270427T180000
 DTEND;TZID=America/New_York:20270427T200000
 SUMMARY:Governor Livingston vs Oak Knoll (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2607:7857852@union-county-interscholastic-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270505T163000
+DTEND;TZID=America/New_York:20270505T183000
+SUMMARY:Elizabeth vs Oak Knoll (Varsity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Home - 4:30 PM
 END:VEVENT
 END:VCALENDAR

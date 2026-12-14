@@ -24,11 +24,28 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:ds:2607:7857859@union-county-interscholastic-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270402T163400
+DTEND;TZID=America/New_York:20270402T183400
+SUMMARY:Elizabeth at Union City High School (Junior Varsity Girls Softbal
+ l)
+DESCRIPTION:Junior Varsity Girls Softball - Away - 4:34 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2607:7775885@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270510T163000
 DTEND;TZID=America/New_York:20270510T183000
 SUMMARY:Elizabeth vs Memorial High School (Junior Varsity Girls Softball)
 DESCRIPTION:Junior Varsity Girls Softball - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2607:7857857@union-county-interscholastic-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270520T161500
+DTEND;TZID=America/New_York:20270520T181500
+SUMMARY:Elizabeth vs Summit (Junior Varsity Girls Softball)
+DESCRIPTION:Junior Varsity Girls Softball - Home - 4:15 PM
 END:VEVENT
 END:VCALENDAR
