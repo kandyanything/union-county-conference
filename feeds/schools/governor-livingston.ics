@@ -753,15 +753,6 @@ SUMMARY:Governor Livingston vs Bernards High School (Junior Varsity Boys
 DESCRIPTION:Junior Varsity Boys Football - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2630:7541853@union-county-interscholastic-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260914T173000
-DTEND;TZID=America/New_York:20260914T193000
-SUMMARY:Governor Livingston vs Kent Place (Junior Varsity Girls Girls Vol
- leyball)
-DESCRIPTION:Junior Varsity Girls Girls Volleyball - Home - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2630:7619903@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260914T173000
@@ -771,21 +762,21 @@ SUMMARY:Governor Livingston at Watchung Hills Regional High School (Junio
 DESCRIPTION:Junior Varsity Girls Field Hockey - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2630:7541853@union-county-interscholastic-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260914T173000
+DTEND;TZID=America/New_York:20260914T193000
+SUMMARY:Governor Livingston vs Kent Place (Junior Varsity Girls Girls Vol
+ leyball)
+DESCRIPTION:Junior Varsity Girls Girls Volleyball - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2630:7534001@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260915T160000
 DTEND;TZID=America/New_York:20260915T180000
 SUMMARY:Governor Livingston vs Kent Place (Varsity Girls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2630:7534002@union-county-interscholastic-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260915T160000
-DTEND;TZID=America/New_York:20260915T180000
-SUMMARY:Governor Livingston vs Kent Place (Junior Varsity Girls Girls Soc
- cer)
-DESCRIPTION:Junior Varsity Girls Girls Soccer - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2630:7538342@union-county-interscholastic-athletic-conference
@@ -803,6 +794,15 @@ DTEND;TZID=America/New_York:20260915T180000
 SUMMARY:Governor Livingston vs Westfield (Junior Varsity Girls Girls Tenn
  is)
 DESCRIPTION:Junior Varsity Girls Girls Tennis - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2630:7534002@union-county-interscholastic-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260915T160000
+DTEND;TZID=America/New_York:20260915T180000
+SUMMARY:Governor Livingston vs Kent Place (Junior Varsity Girls Girls Soc
+ cer)
+DESCRIPTION:Junior Varsity Girls Girls Soccer - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2630:7599323@union-county-interscholastic-athletic-conference
@@ -3575,7 +3575,7 @@ SUMMARY:David Brearley vs Governor Livingston (Varsity Girls Girls Basket
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2630:7570406@union-county-interscholastic-athletic-conference
+UID:ds:2630:7820058@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T173000
 DTEND;TZID=America/New_York:20270105T193000
@@ -3591,7 +3591,7 @@ SUMMARY:Governor Livingston at TBA NJ (Varsity Boys Boys Indoor Track)
 DESCRIPTION:Varsity Boys Boys Indoor Track - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2630:7668280@union-county-interscholastic-athletic-conference
+UID:ds:2630:7820071@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T100000
 DTEND;TZID=America/New_York:20270106T120000
@@ -3599,7 +3599,7 @@ SUMMARY:Governor Livingston at TBA NJ (Varsity Girls Girls Indoor Track)
 DESCRIPTION:Varsity Girls Girls Indoor Track - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2630:7820094@union-county-interscholastic-athletic-conference
+UID:ds:2630:7445069@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T170000
 DTEND;TZID=America/New_York:20270106T190000
@@ -3608,7 +3608,7 @@ SUMMARY:Governor Livingston at Arthur L. Johnson (Junior Varsity Boys Boy
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2630:7820098@union-county-interscholastic-athletic-conference
+UID:ds:2630:7604583@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T200000
@@ -3617,20 +3617,20 @@ SUMMARY:Governor Livingston at Arthur L. Johnson (Varsity Boys Boys Wrest
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2630:7612881@union-county-interscholastic-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270106T181500
-DTEND;TZID=America/New_York:20270106T201500
-SUMMARY:Governor Livingston vs Westfield (Varsity Boys Boys Swimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Home - 6:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2630:7820100@union-county-interscholastic-athletic-conference
+UID:ds:2630:7613702@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T181500
 DTEND;TZID=America/New_York:20270106T201500
 SUMMARY:Governor Livingston vs Westfield (Varsity Girls Girls Swimming)
 DESCRIPTION:Varsity Girls Girls Swimming - Home - 6:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2630:7820099@union-county-interscholastic-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270106T181500
+DTEND;TZID=America/New_York:20270106T201500
+SUMMARY:Governor Livingston vs Westfield (Varsity Boys Boys Swimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Home - 6:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2630:7820102@union-county-interscholastic-athletic-conference
@@ -3759,7 +3759,7 @@ SUMMARY:Governor Livingston vs Montville Township High School (Varsity Co
 DESCRIPTION:Varsity Coed Coed Ice Hockey - Home - 8:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2630:7445076@union-county-interscholastic-athletic-conference
+UID:ds:2630:7820165@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T100000
 DTEND;TZID=America/New_York:20270109T120000
@@ -3777,15 +3777,6 @@ SUMMARY:Governor Livingston vs New Providence (Junior Varsity Boys Boys B
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2630:7820178@union-county-interscholastic-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270109T130000
-DTEND;TZID=America/New_York:20270109T150000
-SUMMARY:Governor Livingston vs New Providence (Freshman Boys Boys Basketb
- all)
-DESCRIPTION:Freshman Boys Boys Basketball - Home - 1:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2630:7445075@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T130000
@@ -3793,6 +3784,15 @@ DTEND;TZID=America/New_York:20270109T150000
 SUMMARY:Governor Livingston vs Arthur L. Johnson (Varsity Girls Girls Bas
  ketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 1:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2630:7572045@union-county-interscholastic-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270109T130000
+DTEND;TZID=America/New_York:20270109T150000
+SUMMARY:Governor Livingston vs New Providence (Freshman Boys Boys Basketb
+ all)
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2630:7820180@union-county-interscholastic-athletic-conference
@@ -4181,12 +4181,20 @@ SUMMARY:Elizabeth vs Governor Livingston (Junior Varsity Girls Girls Bask
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2630:7820385@union-county-interscholastic-athletic-conference
+UID:ds:2630:7572061@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T173000
 DTEND;TZID=America/New_York:20270119T193000
 SUMMARY:Governor Livingston vs Roselle Park (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2630:7613736@union-county-interscholastic-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270119T181500
+DTEND;TZID=America/New_York:20270119T201500
+SUMMARY:Governor Livingston vs Union (Varsity Girls Girls Swimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Home - 6:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2630:7612888@union-county-interscholastic-athletic-conference
@@ -4195,14 +4203,6 @@ DTSTART;TZID=America/New_York:20270119T181500
 DTEND;TZID=America/New_York:20270119T201500
 SUMMARY:Governor Livingston vs Union (Varsity Boys Boys Swimming)
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 6:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2630:7820393@union-county-interscholastic-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270119T181500
-DTEND;TZID=America/New_York:20270119T201500
-SUMMARY:Governor Livingston vs Union (Varsity Girls Girls Swimming)
-DESCRIPTION:Varsity Girls Girls Swimming - Home - 6:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ics:OakKnoll:16657987www.oakknoll.org@union-county-interscholastic-at
@@ -4222,7 +4222,7 @@ SUMMARY:Governor Livingston at Oak Knoll (Varsity Girls Girls Swimming)
 DESCRIPTION:Varsity Girls Girls Swimming - Away - 2:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2630:7613556@union-county-interscholastic-athletic-conference
+UID:ds:2630:7820399@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T144500
 DTEND;TZID=America/New_York:20270120T164500
@@ -4349,7 +4349,16 @@ SUMMARY:Governor Livingston at Roselle Park (Junior Varsity Boys Boys Wre
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2630:7660005@union-county-interscholastic-athletic-conference
+UID:ds:2630:7573206@union-county-interscholastic-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270123T100000
+DTEND;TZID=America/New_York:20270123T120000
+SUMMARY:Governor Livingston vs Chatham High School (Freshman Boys Boys Ba
+ sketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2630:7784761@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270123T100000
 DTEND;TZID=America/New_York:20270123T120000
@@ -4365,15 +4374,6 @@ DTEND;TZID=America/New_York:20270123T120000
 SUMMARY:Governor Livingston vs Chatham High School (Junior Varsity Boys B
  oys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 10:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2630:7573206@union-county-interscholastic-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270123T100000
-DTEND;TZID=America/New_York:20270123T120000
-SUMMARY:Governor Livingston vs Chatham High School (Freshman Boys Boys Ba
- sketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2630:7784779@union-county-interscholastic-athletic-conference
@@ -4403,7 +4403,7 @@ SUMMARY:Governor Livingston at Whippany Park High School (Junior Varsity
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2630:7768631@union-county-interscholastic-athletic-conference
+UID:ds:2630:7809902@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270123T140000
 DTEND;TZID=America/New_York:20270123T160000
@@ -4643,7 +4643,7 @@ SUMMARY:Governor Livingston at Bernards High School (Varsity Coed Coed Fe
 DESCRIPTION:Varsity Coed Coed Fencing - Away - 8:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2630:7820656@union-county-interscholastic-athletic-conference
+UID:ds:2630:7445115@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270130T103000
 DTEND;TZID=America/New_York:20270130T123000
