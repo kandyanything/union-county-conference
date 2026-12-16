@@ -39,6 +39,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var divisionOrder = [];
     var divisionLabels = {};
     var awards = [];
+    var sportNotes = {};         // sport -> subtitle, for honors from another conference
 
     // The conference's lists use short names for a few schools.
     var SCHOOL_ALIASES = {
@@ -66,6 +67,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
         divisionOrder = (data.divisionOrder || []).map(function (d) { return String(d).toLowerCase(); });
         divisionLabels = data.divisionLabels || {};
+        sportNotes = data.sportNotes || {};
         awards = (data.awards || []).map(function (a) { return String(a).toLowerCase(); });
 
         var all = (data.selections || []).filter(function (s) {
@@ -240,7 +242,8 @@ document.addEventListener('DOMContentLoaded', function () {
         var county = selections.some(function (s) {
             return s.sport === first.sport && String(s.division).toLowerCase() === 'all-union county';
         });
-        if (sub) sub.textContent = (county ? 'All-Union County and Union County Conference division honors in '
+        if (sub && sportNotes[first.sport]) sub.textContent = sportNotes[first.sport];
+        else if (sub) sub.textContent = (county ? 'All-Union County and Union County Conference division honors in '
             : 'Union County Conference division honors in ') + first.sport + '.';
         document.title = first.sport + ' All-Conference | UCC';
     }
