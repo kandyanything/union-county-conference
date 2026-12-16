@@ -29,7 +29,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var empty = section.querySelector('.allconf-empty');
     if (!controls || !yearSel || !results || !empty) return;
 
-    var TEAM_ORDER = ['first team', 'second team', 'third team', 'honorable mention'];
+    var TEAM_ORDER = ['all-conference', 'first team', 'second team', 'third team', 'honorable mention'];
     var params = new URLSearchParams(location.search);
     var wanted = params.get('sport');
     var wantedDivision = params.get('division');
@@ -236,7 +236,12 @@ document.addEventListener('DOMContentLoaded', function () {
         var sub = document.querySelector('.page-head p');
         if (eyebrow && first.season) eyebrow.textContent = first.season + ' All-Conference';
         if (h1) h1.textContent = first.sport;
-        if (sub) sub.textContent = 'All-Union County and Union County Conference division honors in ' + first.sport + '.';
+        // Only mention the county-wide UCIAC teams when this sport has them.
+        var county = selections.some(function (s) {
+            return s.sport === first.sport && String(s.division).toLowerCase() === 'all-union county';
+        });
+        if (sub) sub.textContent = (county ? 'All-Union County and Union County Conference division honors in '
+            : 'Union County Conference division honors in ') + first.sport + '.';
         document.title = first.sport + ' All-Conference | UCC';
     }
 
