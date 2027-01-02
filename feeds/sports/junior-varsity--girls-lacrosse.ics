@@ -701,11 +701,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:2678:7774062@union-county-interscholastic-athletic-conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270508
-DTEND;VALUE=DATE:20270509
+DTSTART;TZID=America/New_York:20270508T113000
+DTEND;TZID=America/New_York:20270508T133000
 SUMMARY:Jonathan Dayton at North Brunswick Township High School (Junior V
  arsity Girls Girls Lacrosse)
-DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2678:7817385@union-county-interscholastic-athletic-conference
